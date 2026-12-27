@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "flannelcrm": { "type": "http", "url": "https://app.flannelcrm.com/mcp" }
+  }
+}

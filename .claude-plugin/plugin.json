@@ -1,0 +1,11 @@
+{
+  "name": "flannelcrm",
+  "displayName": "FlannelCRM",
+  "version": "1.0.0",
+  "description": "Run your home service business from Claude: see the day's visits, follow up on leads, and draft estimates in FlannelCRM.",
+  "author": { "name": "FlannelCRM LLC", "email": "support@flannelcrm.com", "url": "https://flannelcrm.com" },
+  "homepage": "https://flannelcrm.com/claude/",
+  "privacyPolicyUrl": "https://flannelcrm.com/privacy/",
+  "license": "MIT",
+  "keywords": ["crm", "home services", "field service", "estimates", "scheduling"]
+}
